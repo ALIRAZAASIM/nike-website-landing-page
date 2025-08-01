@@ -1,0 +1,146 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background: #d0d4D5;
+}
+.nav img{
+         height: 50px;
+         width: auto;
+         margin-right: 40px;
+         cursor: pointer;
+}
+.nav{
+    height: 110px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.nav-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-1 ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+}
+.nav-1 ul li {
+    margin-right: 60px;
+    font-size: 15px;
+    font-weight:500;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.nav-2 i{
+    margin-right: 40px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.content{
+    height: calc(100%-110px);
+    position: relative;
+    width: 100%;
+    display: flex;
+}
+.content-left{
+    height: 100%;
+    width: 40%;
+    padding: 80px 100px;
+}
+.content-left h5{
+    font-size: 20px;
+    text-transform:capitalize;
+    color: #555;
+    margin-top: 5px;
+}
+.content-left h1{
+    font-size: 45px;
+    text-transform:uppercase;
+    color: #000;
+    margin-bottom:20px;
+}
+.content-left p{
+    font-size: 15px;
+    width: 80%;
+    margin-bottom: 30px;
+    color: #000;
+}
+.content-left button{
+    background-color: #000;
+    color: #d0d4D5;
+    padding: 12px 40px;
+    font-size: 15px;
+    border-radius: 50px;
+    border: none;
+    border-top-left-radius: 0;
+}
+.content-right{
+    height: 80%;
+    width: 60%;
+    padding: 80px 100px;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+.content-right::-webkit-scrollbar{
+    display: none;
+}
+.product{
+    height: 370px;
+    width: 250px;
+    background-color: #fffff0;
+    position: relative;
+    box-shadow:0px 5px 5px rgb(20, 10, 29);
+    display: inline-block;
+    margin: 10px;
+}
+.product img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    position: absolute;
+    bottom: 20%;
+}
+.product h4{
+    position: absolute;
+    bottom: 28%;
+    font-size: 18px;
+    text-transform: capitalize;
+    padding-left: 5px;
+}
+.categories{
+    position: absolute;
+    bottom: 20%;
+    font-weight: 400;
+    text-transform: capitalize;
+    padding-left: 5px;
+}
+.color{
+    position: absolute;
+    bottom: 15%;
+    font-weight: 400;
+    font-size: 15px;
+    text-transform: capitalize;
+     padding-left: 5px;
+}
+.price{
+    position: absolute;
+    bottom: 5%;
+    font-weight: 600;
+    text-transform: capitalize;
+     padding-left: 5px;
+}
